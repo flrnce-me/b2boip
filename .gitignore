@@ -1,0 +1,6 @@
+__pycache__/
+*.wav
+*.csv
+test-a/pistes/
+test-d/carabiner/
+test-d/enregistrements/

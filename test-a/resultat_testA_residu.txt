@@ -1,0 +1,63 @@
+Erreur de l'estimateur = (correction trouvée - correction vraie), en ms. 0 = parfait.
+biais = erreur moyenne (réglable une fois pour toutes) ; dispersion = écart-type (ce qu'on ne peut pas régler)
+
+### condition : propre
+piste              bloc    biais  dispersion  |err|>5 ms  |err|>2 ms  estimations
+etalon_clic_120      4s   -1.84       0.01         0.0%        0.0%          348
+etalon_clic_120      8s   -1.84       0.01         0.0%        0.0%          168
+etalon_clic_120     16s   -1.84       0.01         0.0%        0.0%           84
+dubstep_140          4s   -1.62       0.01         0.0%        0.0%          348
+dubstep_140          8s   -1.62       0.01         0.0%        0.0%          168
+dubstep_140         16s   -1.63       0.01         0.0%        0.0%           84
+dnb_174              4s   -1.42       0.02         0.0%        0.0%          348
+dnb_174              8s   -1.43       0.01         0.0%        0.0%          168
+dnb_174             16s   -1.44       0.01         0.0%        0.0%           84
+riddim_swing_150     4s   -1.44       0.01         0.0%        0.0%          348
+riddim_swing_150     8s   -1.44       0.01         0.0%        0.0%          168
+riddim_swing_150    16s   -1.42       0.01         0.0%        0.0%           84
+
+### condition : bruit
+piste              bloc    biais  dispersion  |err|>5 ms  |err|>2 ms  estimations
+etalon_clic_120      4s   -1.54       0.03         0.0%        0.0%          348
+etalon_clic_120      8s   -1.54       0.03         0.0%        0.0%          168
+etalon_clic_120     16s   -1.54       0.02         0.0%        0.0%           84
+dubstep_140          4s   -1.26       0.07         0.0%        0.0%          348
+dubstep_140          8s   -1.26       0.05         0.0%        0.0%          168
+dubstep_140         16s   -1.27       0.06         0.0%        0.0%           84
+dnb_174              4s   -1.17       3.33         0.9%        0.9%          348
+dnb_174              8s   -1.60       5.04         0.6%        0.6%          168
+dnb_174             16s   -1.22       0.09         0.0%        0.0%           84
+riddim_swing_150     4s   -1.22       0.06         0.0%        0.0%          348
+riddim_swing_150     8s   -1.22       0.05         0.0%        0.0%          168
+riddim_swing_150    16s   -1.22       0.05         0.0%        0.0%           84
+
+### condition : autre piste
+piste              bloc    biais  dispersion  |err|>5 ms  |err|>2 ms  estimations
+etalon_clic_120      4s   -1.64       0.04         0.0%        0.0%          348
+etalon_clic_120      8s   -1.65       0.04         0.0%        0.0%          168
+etalon_clic_120     16s   -1.65       0.03         0.0%        0.0%           84
+dubstep_140          4s   -1.44       0.09         0.0%        0.0%          348
+dubstep_140          8s   -1.43       0.06         0.0%        0.0%          168
+dubstep_140         16s   -1.46       0.07         0.0%        0.0%           84
+dnb_174              4s   -1.41       0.09         0.0%        0.0%          348
+dnb_174              8s   -1.43       0.06         0.0%        0.0%          168
+dnb_174             16s   -1.44       0.04         0.0%        0.0%           84
+riddim_swing_150     4s   -1.43       0.02         0.0%        0.0%          348
+riddim_swing_150     8s   -1.43       0.01         0.0%        0.0%          168
+riddim_swing_150    16s   -1.42       0.01         0.0%        0.0%           84
+
+### condition : bruit + autre piste
+piste              bloc    biais  dispersion  |err|>5 ms  |err|>2 ms  estimations
+etalon_clic_120      4s   -1.47       0.05         0.0%        0.0%          348
+etalon_clic_120      8s   -1.47       0.04         0.0%        0.0%          168
+etalon_clic_120     16s   -1.47       0.04         0.0%        0.0%           84
+dubstep_140          4s   -0.96       2.75         0.9%        0.9%          348
+dubstep_140          8s   -1.20       0.09         0.0%        0.0%          168
+dubstep_140         16s   -1.19       0.08         0.0%        0.0%           84
+dnb_174              4s   -1.74       8.16         2.6%        2.6%          348
+dnb_174              8s   -1.19       0.09         0.0%        0.0%          168
+dnb_174             16s   -1.20       0.09         0.0%        0.0%           84
+riddim_swing_150     4s   -1.24       0.09         0.0%        0.0%          348
+riddim_swing_150     8s   -1.23       0.08         0.0%        0.0%          168
+riddim_swing_150    16s   -1.24       0.08         0.0%        0.0%           84
+

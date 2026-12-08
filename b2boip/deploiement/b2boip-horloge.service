@@ -1,0 +1,36 @@
+[Unit]
+Description=B2BoIP - service horloge (maitre du temps)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=b2boip
+Group=b2boip
+WorkingDirectory=/opt/b2boip
+# Remplacer --adresse par l'adresse que les DJ peuvent joindre (de preference sur un VPN prive)
+ExecStart=/usr/bin/python3 -I /opt/b2boip/horloge_serveur.py --adresse 127.0.0.1 --port 47100 --journaux /var/lib/b2boip/journaux
+Restart=on-failure
+RestartSec=5
+# Durcissement systemd
+ReadWritePaths=/var/lib/b2boip
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictNamespaces=true
+LockPersonality=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

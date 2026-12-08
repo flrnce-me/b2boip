@@ -1,0 +1,24 @@
+
+== dnb_174 - vrai tempo 174 BPM, Mixxx a trouvé 87.0000 BPM (rapport de période Mixxx/vrai = 2.000)
+   1er temps vrai 512.0 ms ; 1er temps Mixxx 165.6 ms
+   écart grille-vrai : début 1.5 ms | milieu 1.5 ms | fin 1.5 ms | pire 1.5 ms (valeurs absolues ; signe du décalage constant : -1)
+   la grille Mixxx tombe sur le(s) temps n° [2, 4] de la mesure (4 = chaque temps ; 2 et 4 = les caisses claires)
+   TEMPO FAUX ou multiple ; 172 temps Mixxx pour 344 temps vrais
+
+== dubstep_140 - vrai tempo 140 BPM, Mixxx a trouvé 93.3333 BPM (rapport de période Mixxx/vrai = 1.500)
+   1er temps vrai 337.0 ms ; 1er temps Mixxx 546.4 ms
+   écart grille-vrai : début 107.1 ms | milieu 107.1 ms | fin 107.1 ms | pire 209.4 ms (valeurs absolues ; signe du décalage constant : +1)
+   la grille Mixxx tombe sur le(s) temps n° [1, 2, 3, 4] de la mesure (4 = chaque temps ; 2 et 4 = les caisses claires)
+   TEMPO FAUX ou multiple ; 184 temps Mixxx pour 277 temps vrais
+
+== etalon_clic_120 - vrai tempo 120 BPM, Mixxx a trouvé 120.0000 BPM (rapport de période Mixxx/vrai = 1.000)
+   1er temps vrai 250.0 ms ; 1er temps Mixxx 238.3 ms
+   écart grille-vrai : début 11.7 ms | milieu 11.7 ms | fin 11.7 ms | pire 11.7 ms (valeurs absolues ; signe du décalage constant : -1)
+   la grille Mixxx tombe sur le(s) temps n° [1, 2, 3, 4] de la mesure (4 = chaque temps ; 2 et 4 = les caisses claires)
+   tempo juste ; 237 temps Mixxx pour 237 temps vrais
+
+== riddim_swing_150 - vrai tempo 150 BPM, Mixxx a trouvé 150.0000 BPM (rapport de période Mixxx/vrai = 1.000)
+   1er temps vrai 201.0 ms ; 1er temps Mixxx 196.7 ms
+   écart grille-vrai : début 4.3 ms | milieu 4.3 ms | fin 4.3 ms | pire 4.3 ms (valeurs absolues ; signe du décalage constant : -1)
+   la grille Mixxx tombe sur le(s) temps n° [1, 2, 3, 4] de la mesure (4 = chaque temps ; 2 et 4 = les caisses claires)
+   tempo juste ; 297 temps Mixxx pour 297 temps vrais
