@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 FLRNCE (https://github.com/flrnce-me)
+Required Notice: Copyright (c) 2026 SAKIΞ (https://github.com/sakie-me)
 
 # PolyForm Noncommercial License 1.0.0
 
